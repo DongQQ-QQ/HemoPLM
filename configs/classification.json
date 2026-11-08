@@ -1,0 +1,25 @@
+{
+  "task": "classification",
+  "dataset": "HemoPI2-2025 fixed 1540/386 split",
+  "seeds": [40, 41, 42, 43, 44],
+  "folds": 5,
+  "plms": ["esm2_t33", "prot_t5", "esm2_t12"],
+  "pooling": "mean over valid residues",
+  "max_sequence_length": 100,
+  "pca_dim": 256,
+  "lr": 0.001,
+  "weight_decay": 0.05,
+  "dropout": 0.3,
+  "width": 77,
+  "second_hidden": 64,
+  "batch_size": 64,
+  "max_epochs": 60,
+  "patience": 10,
+  "min_epochs": 5,
+  "clip_grad": 1.0,
+  "threshold": 0.5,
+  "selection": "maximum validation MCC; exact ties use AUROC then earliest epoch",
+  "full_refit_epochs": "median of five selected fold epochs",
+  "threads": 4
+}
+

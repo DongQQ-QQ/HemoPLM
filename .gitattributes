@@ -1,0 +1,8 @@
+*.npy binary
+*.pt binary
+*.png binary
+*.fasta text eol=lf
+*.csv text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+

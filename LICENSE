@@ -1,0 +1,70 @@
+HemoPLM PEER-REVIEW AND NON-COMMERCIAL ACADEMIC VALIDATION LICENSE
+Version 1.0, 8 November 2026
+
+Copyright (c) 2026. All rights reserved except as expressly granted below.
+
+1. Limited permission
+
+Permission is granted, without charge, to journal editors, peer reviewers, and
+academic researchers to download, install, execute, and make temporary or
+internal copies and modifications of HemoPLM solely for either of these
+purposes:
+
+  a. confidential evaluation during journal peer review; or
+  b. non-commercial academic verification or reproduction of the scientific
+     results reported with HemoPLM.
+
+This permission is non-exclusive, non-transferable, and revocable upon breach
+of these terms. "Non-commercial" means that the activity is not primarily
+intended for commercial advantage or monetary compensation.
+
+2. Reporting validation results
+
+Recipients may publish or report independently obtained validation findings
+and may quote brief excerpts as permitted by law, provided that HemoPLM and
+the associated article are appropriately cited when citation details are
+available. This clause does not grant permission to redistribute repository
+files, modified versions, model checkpoints, figures, or documentation.
+
+3. Restrictions
+
+Except where separate third-party terms apply, no permission is granted to:
+
+  a. use HemoPLM for a commercial purpose;
+  b. publicly redistribute, republish, sublicense, sell, or transfer HemoPLM
+     or a modified or derivative version of it;
+  c. offer HemoPLM or its outputs as a hosted service, product, or paid
+     consulting deliverable;
+  d. use HemoPLM to train or develop another model except to the extent
+     strictly necessary for the validation activities allowed in section 1;
+  e. remove or alter copyright, license, attribution, or provenance notices.
+
+4. Third-party materials
+
+This license applies only to original HemoPLM materials for which the
+repository owner is entitled to grant permission. Third-party datasets,
+software, pretrained models, and other materials remain governed by their own
+terms. Nothing in this license limits rights independently granted by those
+third parties. See THIRD_PARTY_NOTICES.md and data/SOURCES.md.
+
+5. Termination
+
+The permission granted here terminates automatically upon breach. On
+termination, the recipient must stop using HemoPLM and delete copies made
+under this license, except for records that a journal must retain under its
+confidential peer-review policy or that law requires the recipient to retain.
+
+6. No warranty and limitation of liability
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE MATERIALS OR
+THEIR USE.
+
+7. Additional permission
+
+Any use outside this license requires separate prior written permission from
+the copyright holder. A request may be opened through the repository's public
+issue or contact channel once one is provided.

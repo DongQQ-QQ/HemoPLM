@@ -1,0 +1,25 @@
+{
+  "task": "regression",
+  "dataset": "HemoPI2-2025 fixed 1540/386 split",
+  "target": "-ln(HC50/uM)",
+  "seeds": [40, 41, 42, 43, 44],
+  "folds": 5,
+  "plms": ["esm2_t33", "prot_t5", "esm2_t12"],
+  "pooling": "mean over valid residues",
+  "max_sequence_length": 100,
+  "pca_dim": 256,
+  "lr": 0.002,
+  "weight_decay": 0.05,
+  "dropout": 0.3,
+  "width": 77,
+  "second_hidden": 64,
+  "batch_size": 32,
+  "max_epochs": 60,
+  "patience": 10,
+  "min_epochs": 5,
+  "clip_grad": 1.0,
+  "selection": "minimum validation MSE; improvement tolerance 1e-12",
+  "full_refit_epochs": "median of five selected fold epochs",
+  "threads": 4
+}
+
